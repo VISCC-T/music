@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="ddfbd92e-18d7-4f75-b91b-43d1acedc2e9" name="更改" comment="更新丁梦馨歌单" />
+    <list default="true" id="ddfbd92e-18d7-4f75-b91b-43d1acedc2e9" name="更改" comment="Add王中杰">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -94,6 +96,7 @@
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="更新丁梦馨歌单" />
-    <option name="LAST_COMMIT_MESSAGE" value="更新丁梦馨歌单" />
+    <MESSAGE value="Add王中杰" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add王中杰" />
   </component>
 </project>
